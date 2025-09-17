@@ -1,0 +1,416 @@
+* {
+    margin: 0; 
+    padding: 0;
+} 
+
+body {
+    font-family:Arial, Helvetica, sans-serif; 
+    height: 100vh;
+    background-color: #404eed;  
+} 
+
+.container_primeira_area {
+    background-image: url(discord-png.png);
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    padding: 10px;
+    background-position: center;
+    background-color: #404eed;;
+}  
+
+.discord_logo {
+    width: 160.966px;
+    cursor: pointer;
+}
+
+
+.container_header {
+    display: flex; 
+    justify-content: space-evenly;
+    margin-top: 20px; 
+    color: white; 
+    align-items: center; 
+    font-size: 1rem; 
+}  
+
+.header_nav {
+    display: flex; 
+    justify-content: space-evenly; 
+    width: 50%;
+} 
+
+.botoes_header { 
+    font-weight: bold;
+    cursor: pointer; 
+    padding: 10px; 
+} 
+
+.botoes_header:hover {
+    text-decoration: underline;
+}
+
+.botao_open_discord { 
+    background-color: white; 
+    color: black;
+    padding: 12px 16px; 
+    border-radius: 40px; 
+    cursor: pointer;
+    transition: 0.3s;
+} 
+
+.botao_open_discord:hover {
+    color:#404eed; 
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.151);
+    transform: scale(1.1);
+}
+
+.container_apresentacao {
+    display: flex;
+    flex-direction: column;
+    text-align: center; 
+    padding: 40px; 
+    color: white;   
+    background-image: url(imagens/discord-png.png);
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    background-position: center;
+    background-color: #404eed;;
+}  
+
+.container_conteudo_apresentacao {
+    display:flex; 
+    flex-direction: column; 
+    align-items: center;
+} 
+
+.titulo_apresentacao {
+    font-size: 3.5rem;
+    text-transform: uppercase; 
+    width: 360px; 
+}
+
+.mensagem_principal {
+    line-height: 1.7;
+    margin-top: 40px;  
+    font-style:inherit; 
+    font-size: 1.25rem; 
+    width: 830px;
+}
+
+.container_botao_principal {
+    display: flex ;
+    justify-content: center; 
+    gap: 32px;
+    font-size: 1.25rem; 
+    margin: 25px 0 0;
+}
+
+.donwload_botao {
+    padding: 16px 32px;
+    background-color: white; 
+    color: black;
+    border-radius: 50px;
+    cursor: pointer; 
+    transition: 0.3s; 
+}  
+
+.donwload_botao:hover {
+    color:#404eed; 
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.212); 
+    transform: scale(1.1);
+}
+
+.open_navegador_botao {
+    padding: 16px 32px; 
+    background-color: #23272a;
+    color: white;
+    border-radius: 50px; 
+    cursor: pointer; 
+    transition: 0.3s; 
+} 
+
+.open_navegador_botao:hover {
+    box-shadow: inset 0 0 100px rgba(255, 255, 255, 0.151), 0 10px 10px rgba(0, 0, 0, 0.212);
+    transform: scale(1.1) 
+}
+
+.container_subareas {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    gap: 110px;
+    padding: 100px; 
+    background-color: white;
+} 
+
+.container_subarea_meio {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 110px; 
+    padding: 100px; 
+    background-color: #f6f6f6;
+}
+
+.imagens_subareas {
+    width: 100%
+}
+
+h2 {
+    font-weight: bold;
+    font-size: 3.125rem; 
+    color:#23272a;
+} 
+
+.texto_subareas {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 420px;
+} 
+
+.subtextos {
+    line-height: 1.7; 
+    font-size: 1.375rem; 
+} 
+
+.container_area_final {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    padding: 100px; 
+    background-color: #f6f6f6;
+} 
+
+.subitem_final {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    gap: 40px; 
+}  
+
+.subtitulo_final {
+    font-size: 3.5rem;
+    width: 840px;
+    text-align: center;
+    text-transform: uppercase; 
+}
+
+.subtexto_final {
+    line-height: 1.7;
+    font-size: 1.375rem;  
+    text-align: center; 
+    width: 1150px;
+} 
+
+.imagem_final {
+    width: 100%;
+} 
+
+.container_subarea_final {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+    padding-bottom:120px; 
+    background-color: #f6f6f6;
+}
+
+.container_subarea_final_conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px; 
+} 
+
+.estrelas_imagem {
+    position: relative; 
+    top: 20px; 
+    width: 100%;
+}
+
+.texto_final {
+    font-size: 2rem; 
+} 
+
+.botao_final {
+    font-size: 1.25rem; 
+    padding: 16px 32px; 
+    background-color: #5865f2;
+    border-radius: 28px; 
+    color: white; 
+    cursor: pointer; 
+    transition: 0.3s; 
+    width: 50%;
+}
+
+.botao_final:hover {
+    box-shadow: inset 0px 0px 100px rgba(255, 255, 255, 0.37), 0 5px 10px rgba(0, 0, 0, 0.397); 
+    transform: scale(1.1)
+}
+
+.footer { 
+    display: flex; 
+    justify-content: center;
+    gap: 120px;
+    padding: 80px; 
+    background-color: #23272a;
+} 
+
+.social {
+    display: flex; 
+    flex-direction: column;
+    gap: 25px; 
+    width: 200px;
+}
+
+.social h3 {
+    text-transform: uppercase; 
+    color: #5865f2;
+    font-size: 2.4rem; 
+    width: 240px;
+}
+
+.seletor {
+    width: 150px;     
+    background-color: transparent;
+    color: white; 
+    border: 0px;
+} 
+
+option{ 
+    background-color: transparent;
+    color: black; 
+}  
+
+.social_medias {
+    display: flex; 
+    align-items: center;
+    gap: 20px; 
+} 
+
+.social_medias img {
+    width: 27px;
+    cursor: pointer;
+}
+
+.footer_subitems {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    color: white; 
+    font-size: 1rem; 
+}  
+
+.footer_subitems a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+} 
+
+h4 {
+    color: #5865f2;
+} 
+
+.container_abaixo_footer {
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center;
+    padding: 30px 0 60px;
+    background:#23272a;
+    color: white; 
+    border-top: 1px solid #5865f2;
+}  
+
+.open_discord_footer {
+    background-color: #5865f2;
+    padding: 12px 16px; 
+    border-radius: 40px;
+    transition: 0.3s;
+    cursor: pointer;
+} 
+
+.open_discord_footer:hover {
+    box-shadow: inset 0 0px 100px rgba(255, 255, 255, 0.37), 0 10px 10px rgba(0, 0, 0, 0.151);
+    transform: scale(1.1)
+}  
+
+.dropdown-botao { 
+    padding: 10px;
+    width: 40px;
+} 
+
+.dropdown_main { 
+    display: flex; 
+    align-items: flex-start;
+    flex-direction: column; 
+    position: absolute; 
+    padding: 15px;
+    gap: 10px;
+    background-color: white; 
+    color: black;
+}  
+
+
+@media (max-width:1200px) { 
+
+    .header_nav {
+        visibility: hidden;
+    } 
+
+    .container_primeira_area {
+        background-position: right top;
+    }
+
+    .container_conteudo_apresentacao {
+        width: 50%
+    }
+
+    .titulo_apresentacao {
+        width:auto;
+    }
+
+    .mensagem_principal {
+        width:auto;
+    }
+
+    .container_botao_principal {
+        width:50% ;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 23px; 
+        text-align: center;
+    }  
+
+    .container_subareas {
+        flex-direction: column;
+    } 
+
+    .container_subarea_meio {
+        flex-direction: column-reverse;
+    }
+
+    .subtexto_final {
+        width: auto;
+    }
+
+    .texto_subareas {
+        width:auto;
+    } 
+
+    .subtitulo_final {
+        width: auto;
+    } 
+
+    .footer {
+        flex-wrap: wrap; 
+        justify-content: flex-start;
+    }
+
+    .social {
+        width: auto;
+    } 
+
+    .social h3 {
+        width: auto;
+    }
+} 
